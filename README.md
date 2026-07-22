@@ -1,7 +1,7 @@
 # Hi there 👋, I'm Abhishesh
 
-🚀 Principal Data Engineer at Xendit
-🌱 I love building scalable data platforms and distributed systems
+🚀 Principal Data Engineer at Xendit<br>
+🌱 I love building scalable data platforms and distributed systems<br>
 💡 Passionate about making complex systems self-serving (boring = efficient)
 
 ### 🌍 Connect with me
